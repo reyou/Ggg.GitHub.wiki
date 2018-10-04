@@ -5,6 +5,10 @@
 
 `git clean --help`
 
+`-f`  
+`--force`  
+If the Git configuration variable clean.requireForce is not set to false, git clean will refuse to delete files or directories unless given -f, -n or -i. Git will refuse to delete directories with .git sub directory or file unless a second -f is given.
+
 `-n`  
 `--dry-run`  
 Don’t actually remove anything, just show what would be done.
