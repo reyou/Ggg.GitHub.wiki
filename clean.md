@@ -23,7 +23,7 @@ Don’t use the standard ignore rules read from .gitignore (per directory) and $
 By default, the git clean command will only remove untracked files that are not ignored. Any file that matches a pattern in your .gitignore or other ignore files will not be removed. If you want to remove those files too, such as to remove all .o files generated from a build so you can do a fully clean build, you can add a -x to the clean command.
 
 ```
-$ git clean -n -d -x
+$ git clean -d -x -n
 Would remove build.TMP
 Would remove test.o
 Would remove tmp/
