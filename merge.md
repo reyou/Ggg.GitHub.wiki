@@ -1,6 +1,9 @@
 * https://stackoverflow.com/questions/16955980/git-merge-master-into-feature-branch
 
+***
+Following will merge www -> qqq
 ```
-git checkout feature1
-git merge master
+git checkout qqq
+git merge www
 ```
+***
