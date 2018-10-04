@@ -24,6 +24,7 @@ By default, the git clean command will only remove untracked files that are not 
 
 ```
 $ git clean -d -x -n
+$ git clean -d -x -f
 Would remove build.TMP
 Would remove test.o
 Would remove tmp/
