@@ -1,4 +1,7 @@
 ***
+**SSH Key:**  
+%USERPROFILE%\\.ssh
+***
 ### How to save a git commit message from windows cmd?
 * https://stackoverflow.com/questions/13340329/how-to-save-a-git-commit-message-from-windows-cmd
 
