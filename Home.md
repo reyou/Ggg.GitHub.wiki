@@ -2,6 +2,14 @@
 **SSH Key:**  
 %USERPROFILE%\\.ssh
 ***
+### Push Sample
+
+```
+$ git commit .
+# Type commit message `<esc> :wq <enter>`
+$ git push
+```
+
 ### How to save a git commit message from windows cmd?
 * https://stackoverflow.com/questions/13340329/how-to-save-a-git-commit-message-from-windows-cmd
 
