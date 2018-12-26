@@ -1,3 +1,11 @@
+### Install Git 
+  * Url:	https://git-scm.com/download/linux
+
+```
+$ sudo apt-get install git
+$ sudo add-apt-repository ppa:git-core/ppa # apt update; apt install git
+```
+
 ### Setting Credentials
 
 ```
