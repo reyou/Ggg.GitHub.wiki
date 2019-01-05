@@ -9,6 +9,7 @@ $ sudo add-apt-repository ppa:git-core/ppa # apt update; apt install git
 ### Setting Credentials
 
 ```
+$ git remote show origin
 $ git config --get remote.origin.url
 $ git remote set-url origin https://shipahi%40example.com:UrlEncodedPassword@github.com/reyou/Ggg.Github.git
 $ git config --global user.email "you@example.com"
