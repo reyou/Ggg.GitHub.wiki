@@ -1,3 +1,13 @@
+### Could not read from remote repository
+
+```
+$ cd C:\Users\shipahi\.ssh
+$ cd C:\Users\shipahi\Documents\MobaXterm\slash\bin
+```
+```
+ssh-keyscan -t rsa gitlab.ggg.com >> C:\Users\shipahi\.ssh\known_hosts
+```
+
 ### Install Git 
   * Url:	https://git-scm.com/download/linux
 
