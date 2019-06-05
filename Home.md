@@ -1,6 +1,17 @@
 ### Could not read from remote repository
 
 ```
+> git push origin develop:develop
+Host key verification failed.
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+``` 
+
+Please make sure you have the correct access rights
+and the repository exists.
+```
 $ cd C:\Users\shipahi\.ssh
 $ cd C:\Users\shipahi\Documents\MobaXterm\slash\bin
 ```
