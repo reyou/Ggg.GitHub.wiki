@@ -1,3 +1,18 @@
+### Filename too long in Git for Windows 
+Url:	https://stackoverflow.com/questions/22575662/filename-too-long-in-git-for-windows
+
+If you run Windows 10 Home Edition you could change your Registry to enable long paths.
+```
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem 
+```
+in regedit and then set `LongPathsEnabled` to `1`.
+
+```
+$ git config --system core.longpaths true
+$ git pull
+```
+
+
 ### Could not read from remote repository
 
 ```
