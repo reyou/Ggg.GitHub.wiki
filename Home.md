@@ -1,5 +1,5 @@
-### git rm - Remove a folder from git tracking - Stack Overflow
-  * Url:	https://stackoverflow.com/questions/24290358/remove-a-folder-from-git-tracking
+### git rm - Remove a folder from git tracking 
+ * Url:	https://stackoverflow.com/questions/24290358/remove-a-folder-from-git-tracking
 
 Step 1. Add the folder path to your repo's root .gitignore file.
 ```
