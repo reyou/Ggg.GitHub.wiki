@@ -1,3 +1,16 @@
+### git rm - Remove a folder from git tracking - Stack Overflow
+  * Url:	https://stackoverflow.com/questions/24290358/remove-a-folder-from-git-tracking
+
+Step 1. Add the folder path to your repo's root .gitignore file.
+```
+path_to_your_folder/
+```
+
+Step 2. Remove the folder from your local git tracking, but keep it on your disk.
+```
+$ git rm -r --cached path_to_your_folder/
+```
+
 ### Filename too long in Git for Windows 
 Url:	https://stackoverflow.com/questions/22575662/filename-too-long-in-git-for-windows
 
