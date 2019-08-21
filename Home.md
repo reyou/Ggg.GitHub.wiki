@@ -68,6 +68,8 @@ $ sudo add-apt-repository ppa:git-core/ppa # apt update; apt install git
 
 ### Setting Credentials
 
+* https://www.urlencoder.org/
+
 ```
 $ git remote show origin
 $ git config --get remote.origin.url
