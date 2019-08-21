@@ -1,3 +1,14 @@
+### Committer's email does not follow the pattern
+
+You need to reconfigure your email
+
+```
+$ git config user.email teoman@shipahi.net
+$ git commit --amend --reset-author
+$ git commit --amend 
+$ git push
+```
+
 ### git rm - Remove a folder from git tracking 
  * Url:	https://stackoverflow.com/questions/24290358/remove-a-folder-from-git-tracking
 
