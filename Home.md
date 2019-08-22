@@ -1,5 +1,8 @@
+### $ git remote set-url origin
+```
+git remote set-url origin https://github.com/reyou/Ggg.GitHub.git
+```
 ### Committer's email does not follow the pattern
-
 You need to reconfigure your email
 
 ```
