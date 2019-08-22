@@ -110,5 +110,15 @@ An alternative that stdcall in the comments mentions is:
 * Press `Escape`
 * Press `shift+Z shift+Z` (capital Z twice).
 
+If you want to write multi line commit message then use git commit. That is when this screen shows up. To write a single line commit message use 
+```
+git commit -m "<commit message>". 
+```
+To exit out of this screen, use 
+```
+ctrl+x and type in y 
+```
+to save the commit message.
+
 ***
 
